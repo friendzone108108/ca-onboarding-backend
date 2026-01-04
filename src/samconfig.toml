@@ -1,0 +1,10 @@
+version = 0.1
+[default.deploy.parameters]
+stack_name = "MINI-ONBOARDING"
+resolve_s3 = true
+s3_prefix = "MINI-ONBOARDING"
+region = "ap-south-1"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+image_repositories = []
+parameter_overrides = "SupabaseUrl=\"https://sapmqweflhqfprkjoikk.supabase.co\" SupabaseKey=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNhcG1xd2VmbGhxZnBya2pvaWtrIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2MTQ5NDcxMSwiZXhwIjoyMDc3MDcwNzExfQ.QZ4AlLQ82mqp37aXpt6a92PgBmYlJm_qOBemJuOIkU8\" SecretKey=\"replace_with_a_strong_random_secret\""
